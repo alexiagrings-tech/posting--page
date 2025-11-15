@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posting Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Simulador de Post</h1>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2>Criar novo post</h2>
+
+            <form id="form-post">
+                <label for="titulo">Título:</label>
+                <input type="text" id="titulo" required>
+
+                <label for="conteudo">Conteúdo:</label>
+                <textarea id="conteudo" rows="6" required></textarea>
+
+                <button type="submit">Publicar Post</button>
+            </form>
+        </section>
+
+        <section class="saida">
+            <h2>Post Publicado</h2>
+            <article class="post-renderizado">
+                <h3 id="renderizador-titulo"></h3>
+                <p id="renderizador-conteudo"></p>
+            </article>
+        </section>
+    </main>
+
+</body>
+<script src="main.js"></script>
+</html>
